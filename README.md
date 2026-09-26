@@ -1,2 +1,0 @@
-# monaCam
-cameroon-creator-platform

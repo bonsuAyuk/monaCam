@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin-dashboard.html
+Disallow: /creator-dashboard.html
+Disallow: /creator-earnings.html
+Disallow: /profile.html
+Disallow: /viewer-dashboard.html
+Disallow: /recovered_video.html
+
+Sitemap: https://monakamer.com/sitemap.xml
